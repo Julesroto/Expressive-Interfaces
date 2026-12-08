@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jules.exe ♡ a day in my internet bedroom</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="day">
+<div id="clock"></div>
+<nav id="dots" aria-label="Stages"></nav>
+<main>
+
+<section class="scene on" id="s0">
+  <div class="win">
+    <div class="bar"><span>Connecting to jules.net...</span><b>x</b></div>
+    <div class="body">
+      <h1>jules.exe</h1>
+      <p id="dialMsg">press &amp; hold the button to dial in ♡</p>
+      <div class="meter"><i id="meterFill"></i></div>
+      <button id="dialBtn" class="big">☎ HOLD TO DIAL</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="s1">
+  <div class="win">
+    <div class="bar"><span>Buddy List — Jules</span><b>x</b></div>
+    <div class="body">
+      <p>how are u feeling? pick a mood:</p>
+      <div class="moods" id="moods">
+        <button data-h="330" data-t="feeling cute, might delete later">💖</button>
+        <button data-h="270" data-t="dreaming in glitter">✨</button>
+        <button data-h="200" data-t="sad song on repeat">🌧️</button>
+        <button data-h="40" data-t="sunshine and iced tea">🌼</button>
+      </div>
+      <label for="away">my away message:</label>
+      <textarea id="away" maxlength="80">feeling cute, might delete later</textarea>
+      <div class="buddy"><span id="status">● Jules</span><em id="preview"></em></div>
+      <small>(the mood you select will change the colour of the website)</small>
+      <button class="next">save &amp; go →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="s2">
+  <p class="hint">spin the CD (drag in circles)</p>
+  <div id="cd"><div class="hole"></div><span>JULES<br>MIX</span></div>
+  <div class="win small">
+    <div class="bar"><span>Now playing</span><b>x</b></div>
+    <div class="body"><h2 id="trackName"></h2><p id="trackTxt"></p>
+      <div id="spotifyWrap" class="hidden"><iframe id="spotifyEmbed" title="Spotify playlist" width="100%" height="80" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+    </div>
+  </div>
+  <button class="next hidden">burn it →</button>
+</section>
+
+<section class="scene" id="s3">
+  <p class="hint">tap the phone to flip it open, then text on the keypad</p>
+  <div id="phone">
+    <div class="lid"><div class="ant"></div></div>
+    <div class="base">
+      <div class="screen" id="screen">tap 2-9 to read my actual texts</div>
+      <div class="keys" id="keys"></div>
+    </div>
+  </div>
+  <button class="next hidden">last stop →</button>
+</section>
+
+<section class="scene" id="s4">
+  <p class="hint" id="wallHint">click anywhere on the wall to stick something on</p>
+  <div id="wall"></div>
+  <button id="signoff" class="big">sign off ♡</button>
+  <div id="bye" class="hidden"><h1>Jules is offline</h1><p id="byeTxt"></p><button id="again" class="big">dial in again</button></div>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
